@@ -1,0 +1,13 @@
+Normal data to test with:
+    I like to make pies
+
+Data that has invalid characters:
+    I like the ~ character
+
+Data that has repeating 'tags':
+    Peter Piper picked a pickled pepper
+
+    banna apple cherry apricot strawberry avocado blueberry orange pineapple
+
+Data from the instructions:
+    Z a1 3q#5 *G& B%%3
